@@ -47,8 +47,8 @@ def response_generator():
 
 def mail_nt_r(input_name, input_email):
     try:
-        sender_email = "bariscancekenx@gmail.com"
-        sender_password = "gqmh rbeq ohdv vjqv"
+        sender_email = YOUR_EMAIL
+        sender_password = YOUR_APP_PASSWORD
 
         verification_code = ''.join(random.choices(string.digits, k=6))
         st.session_state.verification_code = verification_code

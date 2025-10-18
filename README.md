@@ -43,6 +43,12 @@ OPENAI_API_KEY=YOUR_OPENAI_API_KEY
 
 # Tavsiye: web araması için (kullanıyorsanız)
 TAVILY_API_KEY=YOUR_TAVILY_API_KEY
+
+# Doğrulama kodunu gönderecek E-posta için Gmail hesabı
+YOUR_EMAIL='example@gmail.com'
+
+# Doğrulama kodunu gönderecek E-posta'nın Uygulama Geçiş Anahtarı
+YOUR_APP_PASSWORD= 'exmp exmp exmp exmp'
 ```
 
 ## Çalıştırma
